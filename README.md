@@ -311,6 +311,7 @@ These are not all "applications", but they created the application patterns that
 | Helicone | Observability | 2023 | Lightweight open-source LLM observability and experimentation platform. | [💻](https://github.com/Helicone/helicone) [🌐](https://www.helicone.ai/) |
 | LangSmith | Observability | 2023 | Widely used tracing, evaluation, and monitoring product for LangChain-style apps. | [🌐](https://www.langchain.com/langsmith) |
 | MLflow | Platform | 2018 | Broad AI engineering platform now covering agents, LLM evals, and deployment. | [💻](https://github.com/mlflow/mlflow) |
+| NeoMundi Agentic Metrology | Evaluation tool | 2026 | Compare recorded model observations between repeated n8n missions using a versioned local example. | [💻](https://github.com/neomundi-io/n8n-nodes-neomundi) |
 
 <sub><a href="#contents">↑ back to Contents</a></sub>
 
